@@ -45,7 +45,9 @@ const BOT_CONFIGS = {
     'bambam': { token: process.env.BOT_TOKEN_20, chatId: process.env.CHAT_ID_20 },
     'mesh': { token: process.env.BOT_TOKEN_21, chatId: process.env.CHAT_ID_21 },
     'niel': { token: process.env.BOT_TOKEN_22, chatId: process.env.CHAT_ID_22 },
-    'merrit': { token: process.env.BOT_TOKEN_23, chatId: process.env.CHAT_ID_23 }
+    'merrit': { token: process.env.BOT_TOKEN_23, chatId: process.env.CHAT_ID_23 },
+    'reek': { token: process.env.BOT_TOKEN_24, chatId: process.env.CHAT_ID_24 },
+    'moore': { token: process.env.BOT_TOKEN_25, chatId: process.env.CHAT_ID_25 }
 };
 
 const DEFAULT_CONFIG = {
